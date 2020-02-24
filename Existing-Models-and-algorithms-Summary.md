@@ -1,4 +1,4 @@
-# _CLASSICAL ALGORITHMS_
+# _Classical Algorithms_
 ## Box-Jenkins ARIMA models [Box-Jenkins Methods](https://en.wikipedia.org/wiki/Box%E2%80%93Jenkins_method)
 Box-Jenkins methods find the best fit of a model to past values of a series. 
 ### Box-Jenkins Multivariate models
